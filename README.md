@@ -24,8 +24,12 @@ _ _                𓏵        ◟         I'm really friendly I promise        
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/41f2633d31b7d1119085d7b7516b18be09aa742d/skulldivider.gif) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/41f2633d31b7d1119085d7b7516b18be09aa742d/skulldivider.gif)
 
 <div align="right"> 
+
   
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/ef43dc936dccfeca08f07be99d8954c6e42729f3/pink2.gif) you CAN talk to me freely,once again. i dont block people, if theres an issue you have with me for whatever reason,pls open your mouth and tell me so,i do not have an issue with that.
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/ef43dc936dccfeca08f07be99d8954c6e42729f3/pink2.gif) 
+
+
+you CAN talk to me freely,once again. i dont block people, if theres an issue you have with me for whatever reason,pls open your mouth and tell me so,i do not have an issue with that.
 
 you can vent,but please ask before you do it,or else i may not be prepared to comfort you accordingly and cause you even more distress.
 
