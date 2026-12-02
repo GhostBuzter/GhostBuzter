@@ -28,19 +28,3 @@ _ _                𓏵        ◟         I'm really friendly I promise        
 
 
 
-<style>
-  .rainbow-text {
-    background: linear-gradient(90deg, red, orange, green, blue, violet);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    font-weight: bold;
-  }
-</style>
-
-<span class="rainbow-text">Multicolored Gradient Text</span>```diff
-- This line is red
-+ This line is green
-! This line is orange/gray
-@@ This line is blue @@
-```$\color{#ff0000}{\text{Red }} \color{#ff7f00}{\text{Orange }} \color{#008000}{\text{Green }} \color{#0000ff}{\text{Blue}}$
