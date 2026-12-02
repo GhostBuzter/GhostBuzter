@@ -23,15 +23,16 @@ _ _                𓏵        ◟         I'm really friendly I promise        
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/ccae4d55d3e493175c7e4bbbed6c3562d47ca646/41716-tint-ff3f9f-44-difference.png)
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/41f2633d31b7d1119085d7b7516b18be09aa742d/skulldivider.gif) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/41f2633d31b7d1119085d7b7516b18be09aa742d/skulldivider.gif)
 
-<div align="left"> 
+<div align="right"> 
   
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/ef43dc936dccfeca08f07be99d8954c6e42729f3/pink2.gif)
-  
-you CAN talk to me freely,once again. i dont block people, if theres an issue you have with me for whatever reason,pls open your mouth and tell me so,i do not have an issue with that.
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/ef43dc936dccfeca08f07be99d8954c6e42729f3/pink2.gif) you CAN talk to me freely,once again. i dont block people, if theres an issue you have with me for whatever reason,pls open your mouth and tell me so,i do not have an issue with that.
+
 you can vent,but please ask before you do it,or else i may not be prepared to comfort you accordingly and cause you even more distress.
-yes,friend me,but at LEAST talk to me for 5 minutes before jesus CHRIST what happened to stranger danger?
-feel free to bicker with me,i do it all the time and its funny sometimes, watch what you say to my friends ipif you happen to also bicker with them tho,they are not okay with the same things im okay with!
-<div align="right">
+
+yes,you can friend me,but at LEAST talk to me for 5 minutes before jesus CHRIST what happened to stranger danger?
+
+feel free to bicker with me,i do it all the time and its funny sometimes, watch what you say to my friends if you happen to also bicker with them tho,they are not okay with the same things im okay with!
+<div align="left">
   
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/ef43dc936dccfeca08f07be99d8954c6e42729f3/long.gif)
 
