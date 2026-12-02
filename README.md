@@ -30,16 +30,18 @@ _ _                𓏵        ◟         I'm really friendly I promise        
 
 <div align="center">
   
-what you CAN DO is to me freely,once again.
+what you CAN DO is:
+
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)talk to me freely,once again.
 i dont block people, if theres an issue you have with me for whatever reason,
 pls open your mouth and tell me so,i do not have an issue with that.
 
-you can vent,but please ask before you do it,or else i may not be prepared to 
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)you can vent,but please ask before you do it,or else i may not be prepared to 
 comfort you accordingly and cause you even more distress.
 
-yes,you can friend me,but at LEAST talk to me for 5 minutes before jesus CHRIST what happened to stranger danger?
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)yes,you can friend me,but at LEAST talk to me for 5 minutes before jesus CHRIST what happened to stranger danger?
 
-feel free to bicker with me,i do it all the time and its funny sometimes, 
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)feel free to bicker with me,i do it all the time and its funny sometimes, 
 watch what you say to my friends if you happen to also bicker with them tho,they are not okay with 
 the same things im okay with! 
 
