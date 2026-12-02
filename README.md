@@ -29,13 +29,19 @@ _ _                𓏵        ◟         I'm really friendly I promise        
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/ef43dc936dccfeca08f07be99d8954c6e42729f3/pink2.gif) 
 
 
-you CAN talk to me freely,once again. i dont block people, if theres an issue you have with me for whatever reason,pls open your mouth and tell me so,i do not have an issue with that.
+what you CAN DO is to me freely,once again.
+i dont block people, if theres an issue you have with me for whatever reason,
+pls open your mouth and tell me so,i do not have an issue with that.
 
-you can vent,but please ask before you do it,or else i may not be prepared to comfort you accordingly and cause you even more distress.
+you can vent,but please ask before you do it,or else i may not be prepared to 
+comfort you accordingly and cause you even more distress.
 
 yes,you can friend me,but at LEAST talk to me for 5 minutes before jesus CHRIST what happened to stranger danger?
 
-feel free to bicker with me,i do it all the time and its funny sometimes, watch what you say to my friends if you happen to also bicker with them tho,they are not okay with the same things im okay with!
+feel free to bicker with me,i do it all the time and its funny sometimes, 
+watch what you say to my friends if you happen to also bicker with them tho,they are not okay with 
+the same things im okay with!
+
 <div align="left">
   
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/ef43dc936dccfeca08f07be99d8954c6e42729f3/long.gif)
