@@ -28,6 +28,7 @@ _ _                𓏵        ◟         I'm really friendly I promise        
   
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/ef43dc936dccfeca08f07be99d8954c6e42729f3/pink2.gif) 
 <div align="center">
+  
   $\color{pink}{\text{what you CAN DO is:}}$
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)$\textcolor{FF007F}{{talk   to me freely,once again.
