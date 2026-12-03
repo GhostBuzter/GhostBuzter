@@ -57,7 +57,8 @@ the same things im okay with!
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/26011ba92e946111d9363b189e1bf5f43b678241/pulse.gif)
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/2865ca1a142df8db115fb8b0159bbbc8a79cb95c/00fd2d35.gif)⋆.ೃ࿔*:･꧁⎝ 𓆩༺✧༻𓆪 ⎠꧂![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/417d349a8f5b8a95fad4e720c8e5006c13d9958d/4c7c.gif) ⊹˖![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/417d349a8f5b8a95fad4e720c8e5006c13d9958d/bbb4.gif) 𖥔 ݁![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/417d349a8f5b8a95fad4e720c8e5006c13d9958d/4c7c.gif)︶  ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/417d349a8f5b8a95fad4e720c8e5006c13d9958d/bbb4.gif)
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/417d349a8f5b8a95fad4e720c8e5006c13d9958d/98e612d5.gif)
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/417d349a8f5b8a95fad4e720c8e5006c13d9958d/98e612d5.gif) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/a3337805df7c2d005fa5782f2a8edee7b60345cc/dog25.gif) ⋆.ೃ࿔*:･ ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/a3337805df7c2d005fa5782f2a8edee7b60345cc/chihuahua9.gif)
+
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/0fccc5cfe36d8046d2453e15d627b623ff3eebc4/47965-tint-ed4a9b-44-difference.png)
 
 
