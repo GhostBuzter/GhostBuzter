@@ -69,5 +69,10 @@ i dont block people,if theres an issue you have with me for whatever}}$ $\color{
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/e16b44faec3db478767155618d428e76ec901409/Untitled29_20261203032827.png)
 
+<div align="center">
+
+  ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/39dca53286962f86fd60ea9b4dfbb0f859e0e7f6/chain2.gif)
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/39dca53286962f86fd60ea9b4dfbb0f859e0e7f6/48152-tint-ed4a9b-37-difference.png)
+
 
 
