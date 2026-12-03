@@ -44,6 +44,8 @@ comfort you accordingly and cause you even more distress.
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)feel free to bicker with me,i do it all the time and its funny sometimes, 
 watch what you say to my friends if you happen to also bicker with them tho,they are not okay with 
 the same things im okay with! 
+
+
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/26011ba92e946111d9363b189e1bf5f43b678241/pulse.gif)
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/0fccc5cfe36d8046d2453e15d627b623ff3eebc4/47965-tint-ed4a9b-44-difference.png)
