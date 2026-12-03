@@ -80,8 +80,7 @@ i dont block people,if theres an issue you have with me for whatever}}$ $\color{
 
 
 <p align="right">
-  
-  <img src="48143-tint-ed4a9b-32-difference.png" alt="Image 1" height="600">
+    <img src="48143-tint-ed4a9b-32-difference.png" alt="Image 1" height="600">
 </p>
 
 
