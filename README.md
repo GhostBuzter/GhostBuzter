@@ -48,5 +48,6 @@ the same things im okay with!}}$
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/0fccc5cfe36d8046d2453e15d627b623ff3eebc4/47965-tint-ed4a9b-44-difference.png)
 
-$\textcolor{FF007F}{\text{what the fuck}}$
+$\textcolor{FF5733}{\text{Hello World}}$
+
 
