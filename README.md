@@ -9,7 +9,7 @@ _ _                𓏵        ◟         I'm really friendly I promise        
 
   ︶  ྀི ◟  ͜ ◞    '   oh  '       mein     gott
   
-  ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/41f2633d31b7d1119085d7b7516b18be09aa742d/skulldivider.gif)![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/41f2633d31b7d1119085d7b7516b18be09aa742d/skulldivider.gif)
+  ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/41f2633d31b7d1119085d7b7516b18be09aa742d/skulldivider.gif)
   
   ![imge alt](https://github.com/GhostBuzter/GhostBuzter/blob/082221ac356ef51a01ae1c2860436a313ec61037/d7dddb80.gif) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/df6346e4261e1410e9eb1be54c5b99520ae30937/5.gif) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/df6346e4261e1410e9eb1be54c5b99520ae30937/11.gif) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/f2bd734a846734b9efe99d42665a47e771b090ed/ceb8e905.gif) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/fbd08cdbbad5e2ffba36f615f949eff6369a266f/ebd9a341.png) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/df6346e4261e1410e9eb1be54c5b99520ae30937/18.gif) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/df6346e4261e1410e9eb1be54c5b99520ae30937/5.gif)                     
 </div>  
@@ -22,7 +22,7 @@ _ _                𓏵        ◟         I'm really friendly I promise        
 <div align="center">
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/ccae4d55d3e493175c7e4bbbed6c3562d47ca646/41716-tint-ff3f9f-44-difference.png)
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/41f2633d31b7d1119085d7b7516b18be09aa742d/skulldivider.gif)![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/41f2633d31b7d1119085d7b7516b18be09aa742d/skulldivider.gif)
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/41f2633d31b7d1119085d7b7516b18be09aa742d/skulldivider.gif)
 
 
 
