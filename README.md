@@ -32,9 +32,9 @@ _ _                𓏵        ◟         I'm really friendly I promise        
   
 $\color{pink}{\text{what you CAN DO is:}}$
 
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)$\color{#FF007F}{text\{talk to me freely,once again.}}$
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)$\color{#FF007F}{text\{talk to me freely,once again.
 i dont block people, if theres an issue you have with me for whatever reason,
-pls open your mouth and tell me so,i do not have an issue with that.
+pls open your mouth and tell me so,i do not have an issue with that.}}$
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)you can vent,but please ask before you do it,or else i may not be prepared to 
 comfort you accordingly and cause you even more distress.
