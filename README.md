@@ -30,7 +30,7 @@ _ _                𓏵        ◟         I'm really friendly I promise        
 
 <div align="center">
   
-what you CAN DO is:
+$\color{pink}{\text{what you CAN DO is:
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)talk to me freely,once again.
 i dont block people, if theres an issue you have with me for whatever reason,
@@ -43,7 +43,7 @@ comfort you accordingly and cause you even more distress.
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)feel free to bicker with me,i do it all the time and its funny sometimes, 
 watch what you say to my friends if you happen to also bicker with them tho,they are not okay with 
-the same things im okay with! 
+the same things im okay with!}}$
  <div align="left">
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/26011ba92e946111d9363b189e1bf5f43b678241/pulse.gif)
