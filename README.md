@@ -68,7 +68,7 @@ the same things im okay with!
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/07e7ec210b097457faa0068e6ce9cc4296e7bf9b/fire2.gif)
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/0fccc5cfe36d8046d2453e15d627b623ff3eebc4/47965-tint-ed4a9b-44-difference.png)
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/093a0e5d08e488377fe70e987a86c7022e7037f8/c20f17fc.gif) $\color{#FF007F}{\text{PUH-LEAAAAASEEE}}$ $\color{#FC80A5}{\text{respect this}}$ 
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/093a0e5d08e488377fe70e987a86c7022e7037f8/c20f17fc.gif) $\color{#FF007F}{\text{PUH-LEAAAAASEEE}}$ $\color{#FC80A5}{\text{respect this}}$ $\color{#FF007F}{\text{ DNI,if you don't}}$ $\color{#FC80A5}{\text{I'm gonna have}}$ $\color{#FF007F}{\text{a really bad}}$ $\color{#FC80A5}{\text{time and so}}$ $\color{FF007F}{\text{will ypu.}}$
 
 
 
