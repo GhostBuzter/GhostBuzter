@@ -2,12 +2,12 @@
 
 <div align="center">
                   
-$\color{#FF007F}{\text{      ︶     𓏼 ͜͜⠀ྀི       I'd do a flip off radioactive waste just to lick ghostrider◟     𓊆  🐩 𓊇       𝜗℘      }}$
+$\color{#FF007F}{\text{      ︶     𓏼 ͜͜⠀ྀི       I'd do a flip off radioactive waste just to lick ghostrider◟     𓊆  🐩 𓊇       𝜗℘       }}$
    $\color{#FF007F}{\text{  𓎟𓎡               ◞                ⠀ྀ
                𓏵        ◟         I'm really friendly I promise        my friends just piss me off🩷       ᛪ༙֪}}$
 
 
-  ︶  ྀི ◟  ͜ ◞    '   oh  '       mein     gott}}$
+ $\color{#FF007F}{\text{ ︶  ྀི ◟  ͜ ◞    '   oh  '       mein     gott}}$
 
   
   ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/41f2633d31b7d1119085d7b7516b18be09aa742d/skulldivider.gif)
