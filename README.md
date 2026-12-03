@@ -86,11 +86,10 @@ i dont block people,if theres an issue you have with me for whatever}}$ $\color{
 
 
 <p align="left">
-  
-  ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/7ead8bb6dcc4cbf0822f3982a772b1463a1ae4e0/image57.gif)
-  <img src="48144-tint-ed4a9b-41-difference.png" alt="First image" height="400">
-  </p>
 
+  <img src="48144-tint-ed4a9b-41-difference.png" alt="First image" height="500">⋆°❀⋆.ೃ࿔*:･˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁݁ ݁˖![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/1c9ae9c679949e7ad130f20d2dd9b929b76edd0a/a9b25f61.gif) ⋆°❀⋆.ೃ࿔*![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/1c9ae9c679949e7ad130f20d2dd9b929b76edd0a/61f3c269-original.gif) ♡:¨ ·.· ¨: ♡                    ˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁݁ ݁˖
+⠀⠀ ⠀⠀ ⠀⠀ ⠀⠀ ⠀    `· . ꔫ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/1c9ae9c679949e7ad130f20d2dd9b929b76edd0a/d569ed2c-original.gif)
+  </p>
 
 
 
