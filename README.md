@@ -42,11 +42,11 @@ $\color{#FF007F}{\text{      ︶     𓏼 ͜͜⠀ྀི       I'd do a flip off 
 $\color{#FF007F}{\text{talk  to me freely,once again.
 i dont block people,if theres an issue you have with me for whatever}}$ $\color{#FF007F}{\text{reason,pls open your mouth and tell me so,i do not have an issue with that.}}$
 
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)$\color{#FC80A5}{\text{ you can vent,but please ask before you do it,or else i may not be prepared to comfort you accordingly and cause you even more distress.}}$
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)$\color{#FC80A5}{\text{ you can vent,but please ask before you do it,or else i may not be prepared to comfort you}}$ $\color{#FC80A5}{\text{accordingly and cause you even more distress.}}$
 
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)$\color{#FF007F}{\text{ yes,you can friend me,but at LEAST talk to me for 5 minutes before,jesus CHRIST, what happened to stranger danger?}}$
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)$\color{#FF007F}{\text{ yes,you can friend me,but at LEAST talk to me for 5 minutes before,jesus CHRIST, what happened}}$ $\color{#FF007F}{\text{to stranger danger?}}$
 
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)$\color{#FC80A5}{\text{ feel free to bicker with me,i do it all the time and its funny sometimes,watch what you say to my friends if you happen to also bicker with them tho,they are not okay with the same things im okay with!}}$
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)$\color{#FC80A5}{\text{ feel free to bicker with me,i do it all the time and its funny sometimes,watch what you say to my}}$ $\color{#FC80A5}{\text{friends if you happen to also bicker with them tho,they are not okay with the same things im okay with!}}$
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/95356ce7d8491fcf3c42e125600cfb992af71772/blackpolka.gif)
  <div align="left">
