@@ -80,7 +80,7 @@ Some text above...
 
 <p align="center">
   <img src="48143-tint-ed4a9b-32-difference.png" alt="Image 1" height="70">
-  <img src="https://glitter-graphics.net" alt="GIR GIF" width="68" height="70">
+  <img src="https://glitter-graphics.net" alt="<a href="https://www.glitter-graphics.com"><img src="https://dl7.glitter-graphics.net/pub/31/31757eoiilz61h9.gif" width=68 height=70 border=0></a>" width="68" height="70">
 </p>
 
 
