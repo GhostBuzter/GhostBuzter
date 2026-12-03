@@ -55,8 +55,9 @@ the same things im okay with!
  <div align="left">
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/26011ba92e946111d9363b189e1bf5f43b678241/pulse.gif)
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/417d349a8f5b8a95fad4e720c8e5006c13d9958d/4c7c.gif) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/417d349a8f5b8a95fad4e720c8e5006c13d9958d/bbb4.gif) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/417d349a8f5b8a95fad4e720c8e5006c13d9958d/4c7c.gif) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/417d349a8f5b8a95fad4e720c8e5006c13d9958d/bbb4.gif)
 
+⋆.ೃ࿔*:･꧁⎝ 𓆩༺✧༻𓆪 ⎠꧂![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/417d349a8f5b8a95fad4e720c8e5006c13d9958d/4c7c.gif) ⊹ ࣪ ˖⁺‧₊˚ ཐི⋆♱⋆ཋྀ ˚₊‧⁺⊹ ࣪ ˖![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/417d349a8f5b8a95fad4e720c8e5006c13d9958d/bbb4.gif) . ݁₊ ⊹ . ˑ . 𖥔 . ݁₊ ⊹ . ݁![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/417d349a8f5b8a95fad4e720c8e5006c13d9958d/4c7c.gif)︶  ྀི◟  ͜◞˚̣̣̣𓏴 ˚̣̣̣◟  ͜◞ ྀི︶ ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/417d349a8f5b8a95fad4e720c8e5006c13d9958d/bbb4.gif)
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/417d349a8f5b8a95fad4e720c8e5006c13d9958d/98e612d5.gif)
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/0fccc5cfe36d8046d2453e15d627b623ff3eebc4/47965-tint-ed4a9b-44-difference.png)
 
 
