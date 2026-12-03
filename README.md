@@ -79,10 +79,11 @@ i dont block people,if theres an issue you have with me for whatever}}$ $\color{
 
 
 <p align="left">
-  <img src="48143-tint-ed4a9b-32-difference.png" alt="Image 1" height="600>
-  <img src="https://glitter-graphics.net" alt="<="https://www.glitter-graphics.com"><img src="https://dl7.glitter-graphics.net/pub/31/31757eoiilz61h9.gif" width=70 height=100 border=0></a>
-    
-</p>
+  
+  <img src="48144-tint-ed4a9b-41-difference.png" alt="First image" height="400">
+  </p>
+
+
 
 
 
