@@ -78,7 +78,7 @@ i dont block people,if theres an issue you have with me for whatever}}$ $\color{
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/df145ca328be3dde7369eda0ceded438ebbb3e76/jammies.gif) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/df145ca328be3dde7369eda0ceded438ebbb3e76/grrrrr.gif) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/58b7764d3c9fce8cc02af472b015ec4e5e0941f6/mpreg.gif)![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b8b4351c28ebe0483702956bc8be6817627e52e6/b1tch3s.gif)
 
 
-<p align="center">
+<p align="right">
   <img src="48143-tint-ed4a9b-32-difference.png" alt="Image 1" height="600>
   <img src="https://glitter-graphics.net" alt="<="https://www.glitter-graphics.com"><img src="https://dl7.glitter-graphics.net/pub/31/31757eoiilz61h9.gif" width=70 height=100 border=0></a>
     
