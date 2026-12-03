@@ -16,7 +16,7 @@ _ _                𓏵        ◟         I'm really friendly I promise        
 <div align="right">  
   
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/a3833437132bda866fbf16a8b2959aae012f7847/cici20.gif)
-  $\color{pink}{\text{𝗜'𝗠 𝗟𝗜𝗞𝗘 𝗦✶𝗠𝗘 𝗞𝗜𝗡𝗗 𝐎𝗙 𝗦𝗨𝗣𝗘𝗥𝗡꩜𝗩𝗔  .ᐟ}}$
+  $\color{pink}{\text{𝗜'𝗠 𝗟𝗜𝗞𝗘 𝗦✶𝗠𝗘 𝗞𝗜𝗡𝗗 𝐎𝗙 𝗦𝗨𝗣𝗘𝗥𝗡꩜𝗩𝗔  .`}}$
  ![demo](https://github.com/GhostBuzter/GhostBuzter/blob/16e6b2c187d3495eea8cca9d1a0af2833301c43c/sakura-bouncing.gif) [![Hits](https://hits.sh/github.com/GhostBuzter.svg?style=plastic&label=Fatalities&color=bf1268&labelColor=ff6094)](https://hits.sh/github.com/GhostBuzter/)
 
 
@@ -31,9 +31,9 @@ _ _                𓏵        ◟         I'm really friendly I promise        
   
   $\color{pink}{\text{what you CAN DO is:}}$
 
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif) $\textcolor{FF007F}{{talk  to me freely,once again.
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif) talk  to me freely,once again.
 i dont block people, if theres an issue you have with me for whatever reason,
-pls open your mouth and tell me so,i do not have an issue with that.}}$
+pls open your mouth and tell me so,i do not have an issue with that. 
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)you can vent,but please ask before you do it,or else i may not be prepared to 
 comfort you accordingly and cause you even more distress.
