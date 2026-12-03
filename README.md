@@ -87,8 +87,7 @@ i dont block people,if theres an issue you have with me for whatever}}$ $\color{
 
 <p align="left">
 
-  <img src="48144-tint-ed4a9b-41-difference.png" alt="First image" height="500">⋆°❀⋆.ೃ࿔*:･˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁݁ ݁˖![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/1c9ae9c679949e7ad130f20d2dd9b929b76edd0a/a9b25f61.gif) ⋆°❀⋆.ೃ࿔*![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/1c9ae9c679949e7ad130f20d2dd9b929b76edd0a/61f3c269-original.gif) ♡:¨ ·.· ¨: ♡                    ˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁݁ ݁˖![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/49369ba5ef5427707e432a8524767f8c64ae7f72/strawberries1.gif)
-⠀⠀ ⠀⠀ ⠀⠀ ⠀⠀ ⠀    `· . ꔫ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/1c9ae9c679949e7ad130f20d2dd9b929b76edd0a/d569ed2c-original.gif)
+  <img src="48144-tint-ed4a9b-41-difference.png" alt="First image" height="500">⋆°❀⋆.ೃ࿔*:･˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁݁ ݁˖![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/1c9ae9c679949e7ad130f20d2dd9b929b76edd0a/a9b25f61.gif) ⋆°❀⋆.ೃ࿔*![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/1c9ae9c679949e7ad130f20d2dd9b929b76edd0a/61f3c269-original.gif) ♡:¨ ·.· ¨: ♡                    ˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁݁ ݁˖![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/49369ba5ef5427707e432a8524767f8c64ae7f72/strawberries1.gif) `· . ꔫ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/1c9ae9c679949e7ad130f20d2dd9b929b76edd0a/d569ed2c-original.gif)![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/f34490e0995819bb00e4c9fd0a78008f5f520d00/insanetonight.png)
   </p>
 
 
