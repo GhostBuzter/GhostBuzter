@@ -80,7 +80,7 @@ i dont block people,if theres an issue you have with me for whatever}}$ $\color{
 
 <p align="center">
   <img src="48143-tint-ed4a9b-32-difference.png" alt="Image 1" height="500>
-  <img src="https://glitter-graphics.net" alt="<="https://www.glitter-graphics.com"><img src="https://dl7.glitter-graphics.net/pub/31/31757eoiilz61h9.gif" width=68 height=70 border=0></a>" width="100" height="200">
+  <img src="https://glitter-graphics.net" alt="<="https://www.glitter-graphics.com"><img src="https://dl7.glitter-graphics.net/pub/31/31757eoiilz61h9.gif" width=100 height=200 border=0></a>" 
     
 </p>
 
