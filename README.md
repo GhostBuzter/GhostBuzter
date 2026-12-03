@@ -105,3 +105,7 @@ i dont block people,if theres an issue you have with me for whatever}}$ $\color{
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/c792483f16bd359094f33ed51e3034f0eb3e5553/6130186d.gif)
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/8d0af937a963f7b77062f606dce05f09187a85df/d61.gif) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/fd239ec5e877fafa22cd00f38965dac307f01a9f/stars.gif) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/fd239ec5e877fafa22cd00f38965dac307f01a9f/tumblr_inline_pe6lc7ijO61v11djx_1280.gif) ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/fd239ec5e877fafa22cd00f38965dac307f01a9f/i23.png)
+
+<p align="right">
+
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/ae606e87b11e9ffc48596d204581636b9e79547f/Apollo)
