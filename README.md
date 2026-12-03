@@ -30,6 +30,8 @@ _ _                𓏵        ◟         I'm really friendly I promise        
 <div align="center">
   
   ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/95356ce7d8491fcf3c42e125600cfb992af71772/blackpolka.gif)
+
+  
   $\color{pink}{\text{what you CAN DO is:}}$
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)
