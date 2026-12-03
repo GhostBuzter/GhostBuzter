@@ -87,11 +87,12 @@ i dont block people,if theres an issue you have with me for whatever}}$ $\color{
 
 <p align="left">
 
-  <img src="48144-tint-ed4a9b-41-difference.png" alt="First image" height="500">⋆°❀⋆.ೃ࿔*:･˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁݁ ݁˖![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/1c9ae9c679949e7ad130f20d2dd9b929b76edd0a/a9b25f61.gif) ⋆°❀⋆.ೃ࿔*![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/1c9ae9c679949e7ad130f20d2dd9b929b76edd0a/61f3c269-original.gif) ♡:¨ ·.· ¨: ♡                    ˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁݁ ݁˖![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/49369ba5ef5427707e432a8524767f8c64ae7f72/strawberries1.gif) `· . ꔫ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/1c9ae9c679949e7ad130f20d2dd9b929b76edd0a/d569ed2c-original.gif)![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/f34490e0995819bb00e4c9fd0a78008f5f520d00/insanetonight.png)![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/bd66f36758f9844d9d21a550d3dd0457fb1173a4/fce7d473.gif)
+  <img src="48144-tint-ed4a9b-41-difference.png" alt="" height="500">⋆°❀⋆.ೃ࿔*:･˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁݁ ݁˖![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/1c9ae9c679949e7ad130f20d2dd9b929b76edd0a/a9b25f61.gif) ⋆°❀⋆.ೃ࿔*![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/1c9ae9c679949e7ad130f20d2dd9b929b76edd0a/61f3c269-original.gif) ♡:¨ ·.· ¨: ♡                    ˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁݁ ݁˖![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/49369ba5ef5427707e432a8524767f8c64ae7f72/strawberries1.gif) `· . ꔫ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/1c9ae9c679949e7ad130f20d2dd9b929b76edd0a/d569ed2c-original.gif)![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/f34490e0995819bb00e4c9fd0a78008f5f520d00/insanetonight.png)![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/bd66f36758f9844d9d21a550d3dd0457fb1173a4/fce7d473.gif)
   </p>
 
 <p align="right">
  
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/a2267e05087fdd2728a9fb2a88f7787683d9876f/Gunslinger)
 
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/f195e426c4f77a81cbad79d76a9859715ed414b1/Bullet%20puncture%20gif)
 
