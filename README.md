@@ -35,7 +35,7 @@ _ _                𓏵        ◟         I'm really friendly I promise        
   ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/95356ce7d8491fcf3c42e125600cfb992af71772/blackpolka.gif)
 
   
-  $\color{pink}{\text{what you CAN DO is:}}$
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/10e7a17dc88ed886d6cbe55d0b392f886426c706/PNKG2nM.gif) $\color{pink}{\text{what you CAN DO is:}}$ ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/10e7a17dc88ed886d6cbe55d0b392f886426c706/vMPid5j.gif)
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/b28fc7fd9aec93d162ccd5bf7e31e8f930a5ade0/blood5.gif)
 talk  to me freely,once again.
