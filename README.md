@@ -123,7 +123,7 @@ no music yet cries
 
 <p align="left">
 <img align="left" src="./48398-tint-ed4a9b-30-difference.png" alt="Profile Image" width="200" />
-<img src="https://demolab.com" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com" alt="Typing SVG" />
 </p>
 <br clear="left"/>
 
