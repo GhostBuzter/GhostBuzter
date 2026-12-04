@@ -119,15 +119,25 @@ i dont block people,if theres an issue you have with me for whatever}}$ $\color{
   [![GhostBuzter](gif-color-changer-uwarp.design.gif)](https://guns.lol/ghostbuzter)
 
 no music yet cries
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/6ea2ddd6cb36bbd752814759facda1108698fd61/5501d663.gif)
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/6ea2ddd6cb36bbd752814759facda1108698fd61/5501d663.gif) </p>
 
 <p align="left">
 <img align="left" src="./48398-tint-ed4a9b-30-difference.png" alt="Profile Image" width="400" />
 <img src="https://github.com/GhostBuzter/GhostBuzter/blob/ce3e1b0bf9ddfb5f5b52f0d420e9c2cc27076e79/download-2.svg"
-</p><br clear="left"/>  
+  
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/88c2920cae650b98590b5cfaa3306d927e7c9d5e/Beating%20heart%20gif)
+
+
+</p>
+
+
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/dc77034382cc80bdfca7cab73f274921420840d2/Severed%20arm%20thing)⁺‧₊˚ ཐི⋆♱⋆ཋྀ ˚₊‧⁺𖤍⊹ ࣪ ˖
+</p><br clear="left"/>  </p>
 
 <p align="right">
 <img align="right" src="https://github.com/GhostBuzter/GhostBuzter/blob/b014693ef3c92987b4c64896f47d5c1dd4920287/48397-tint-ed4a9b-30-difference.png" alt="Profile Image" width="400" />
 <img src="https://github.com/GhostBuzter/GhostBuzter/blob/b014693ef3c92987b4c64896f47d5c1dd4920287/download-3.svg" />
 </p>
-<br clear="left"/>
+<br clear="left"/> </p>
+
+
