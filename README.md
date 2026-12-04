@@ -124,5 +124,10 @@ no music yet cries
 <p align="left">
 <img align="left" src="./48398-tint-ed4a9b-30-difference.png" alt="Profile Image" width="400" />
 <img src="https://github.com/GhostBuzter/GhostBuzter/blob/ce3e1b0bf9ddfb5f5b52f0d420e9c2cc27076e79/download-2.svg"
-</p><br clear="left"/>
+</p><br clear="left"/>  
 
+<p align="right">
+<img align="right" src="https://github.com/GhostBuzter/GhostBuzter/blob/b014693ef3c92987b4c64896f47d5c1dd4920287/48397-tint-ed4a9b-30-difference.png" alt="Profile Image" width="400" />
+<img src="https://github.com/GhostBuzter/GhostBuzter/blob/b014693ef3c92987b4c64896f47d5c1dd4920287/download-3.svg" />
+</p>
+<br clear="left"/>
