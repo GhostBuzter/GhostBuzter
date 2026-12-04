@@ -123,7 +123,6 @@ no music yet cries
 
 <p align="left">
 <img align="left" src="./48398-tint-ed4a9b-30-difference.png" alt="Profile Image" width="400" />
-<img src="https://github.com/GhostBuzter/GhostBuzter/blob/ab0310cf08ac797f45fab58b54fb4cd84e30ff89/download.svg"
-</p>
-<br clear="left"/>
+<img src="https://github.com/GhostBuzter/GhostBuzter/blob/ce3e1b0bf9ddfb5f5b52f0d420e9c2cc27076e79/download-2.svg"
+</p><br clear="left"/>
 
