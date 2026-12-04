@@ -122,8 +122,9 @@ no music yet cries
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/6ea2ddd6cb36bbd752814759facda1108698fd61/5501d663.gif)
 
 <p align="left">
-<img align="left" src="https://githubusercontent.com" alt="Profile Image" width="200" />
-<a href="https://git.io"><img src="https://demolab.com" alt="Typing SVG" /></a>
+<img align="left" src="./48398-tint-ed4a9b-30-difference.png" alt="Profile Image" width="200" />
+<img src="https://demolab.com" alt="Typing SVG" />
 </p>
 <br clear="left"/>
+
 
