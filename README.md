@@ -166,3 +166,5 @@ no music yet cries
 ⁺‧₊˚ ཐི⋆♱⋆ཋྀ ˚₊‧⁺⋆.ೃ࿔*:･.𖥔 ๋ .•⋆.𖤍.⋆•.  ๋𖥔.. ݁₊ ⊹ . ݁˖ . ݁₊ ⊹۶ৎ⋆.ೃ࿔*:･₊୭⊹‿︵⊱⋆⊰︵‿⊹୧ 𓏲.ೃ࿔❀˙˖ ｡
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/e4a20bc5f9fe2b1a15ab8868c67fe86bf0f859e4/My%20bizzare%20adventure)
+
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/34cedd81aad9ec5092663df9afa42c61d91b65f2/48516-tint-ed4a9b-47-difference.png)
