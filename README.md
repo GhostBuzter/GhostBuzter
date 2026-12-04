@@ -122,9 +122,8 @@ no music yet cries
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/6ea2ddd6cb36bbd752814759facda1108698fd61/5501d663.gif)
 
 <p align="left">
-<img align="left" src="./48398-tint-ed4a9b-30-difference.png" alt="Profile Image" width="200" />
-<img src="https://readme-typing-svg.herokuapp.com" alt="Typing SVG" />
+<img align="left" src="./48398-tint-ed4a9b-30-difference.png" alt="Profile Image" width="400" />
+<img src="https://github.com/GhostBuzter/GhostBuzter/blob/ab0310cf08ac797f45fab58b54fb4cd84e30ff89/download.svg"
 </p>
 <br clear="left"/>
-
 
