@@ -131,13 +131,16 @@ no music yet cries
 </p>
 
 
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/dc77034382cc80bdfca7cab73f274921420840d2/Severed%20arm%20thing)⁺‧₊˚ ཐི⋆♱⋆ཋྀ ˚₊‧⁺𖤍⊹ ࣪ ˖
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/c8f38154ad50ff296c029b0085c2fc1fa7d88b16/48496-tint-ed4a9b-31-difference.png)
+༄✶*ੈ♬°.ೃ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/dc77034382cc80bdfca7cab73f274921420840d2/Severed%20arm%20thing)⁺‧₊˚ ཐི⋆♱⋆ཋྀ ˚₊‧⁺𖤍⊹ ࣪ ˖
 </p><br clear="left"/>  </p>
 
 <p align="right">
 <img align="right" src="https://github.com/GhostBuzter/GhostBuzter/blob/b014693ef3c92987b4c64896f47d5c1dd4920287/48397-tint-ed4a9b-30-difference.png" alt="Profile Image" width="400" />
-<img src="https://github.com/GhostBuzter/GhostBuzter/blob/b014693ef3c92987b4c64896f47d5c1dd4920287/download-3.svg" />
-</p>
+<img src="https://github.com/GhostBuzter/GhostBuzter/blob/b014693ef3c92987b4c64896f47d5c1dd4920287/download-3.svg" /> 
+  
+ ⁺‧₊˚ ཐི⋆♱⋆ཋྀ ˚₊‧⁺𖤍⊹ ࣪ ˖ ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/c8f38154ad50ff296c029b0085c2fc1fa7d88b16/48495-tint-ed4a9b-43-difference.png)![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/6b8ce13c9bd479b5785951394cb628d3d2f8b78c/Snoopy%20gif)
+</p>. ..𓂃 ࣪☘︎ִֶָ ִֶָ་༘࿐❤︎.𖥔 ܁ ˖𓂃.☘︎ ܁˖
 <br clear="left"/> </p>
 
 
