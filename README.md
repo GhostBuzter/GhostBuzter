@@ -125,11 +125,9 @@ no music yet cries
 <img align="left" src="./48398-tint-ed4a9b-30-difference.png" alt="Profile Image" width="400" />
 <img src="https://github.com/GhostBuzter/GhostBuzter/blob/ce3e1b0bf9ddfb5f5b52f0d420e9c2cc27076e79/download-2.svg"
   
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/88c2920cae650b98590b5cfaa3306d927e7c9d5e/Beating%20heart%20gif)
-
+⁺‧₊˚ ཐི⋆♱⋆ཋྀ ˚₊‧⁺༄✶*ੈ♬°.ೃ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/88c2920cae650b98590b5cfaa3306d927e7c9d5e/Beating%20heart%20gif). ݁₊ ⊹ . ݁˖ . ݁°❀⋆.ೃ࿔*:･
 
 </p>
-
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/c8f38154ad50ff296c029b0085c2fc1fa7d88b16/48496-tint-ed4a9b-31-difference.png) 𓏲.ೃ࿔❀˙˖ ｡୭⊹‿︵⊱⋆⊰︵‿⊹୧ ༄✶*ੈ♬°.ೃ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/dc77034382cc80bdfca7cab73f274921420840d2/Severed%20arm%20thing)⁺‧₊˚ ཐི⋆♱⋆ཋྀ ˚₊‧⁺𖤍⊹ ࣪ ˖₊ ⊹۶ৎ⋆.ೃ࿔*:･₊
 </p><br clear="left"/>  </p>
@@ -138,8 +136,8 @@ no music yet cries
 <img align="right" src="https://github.com/GhostBuzter/GhostBuzter/blob/b014693ef3c92987b4c64896f47d5c1dd4920287/48397-tint-ed4a9b-30-difference.png" alt="Profile Image" width="400" />
 <img src="https://github.com/GhostBuzter/GhostBuzter/blob/b014693ef3c92987b4c64896f47d5c1dd4920287/download-3.svg" /> 
   
- ⁺‧₊˚ ཐི⋆♱⋆ཋྀ ˚₊‧⁺𖤍⊹ ࣪ ˖ ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/c8f38154ad50ff296c029b0085c2fc1fa7d88b16/48495-tint-ed4a9b-43-difference.png)![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/6b8ce13c9bd479b5785951394cb628d3d2f8b78c/Snoopy%20gif)
-</p>. ..𓂃 ࣪☘︎ִֶָ ִֶָ་༘࿐❤︎.𖥔 ܁ ˖𓂃.☘︎ ܁˖
+ ⁺‧₊˚ ཐི⋆♱⋆ཋྀ ˚₊‧⁺𖤍⊹ ࣪ ⋆.ೃ࿔*:･˖ ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/c8f38154ad50ff296c029b0085c2fc1fa7d88b16/48495-tint-ed4a9b-43-difference.png).𖥔 ๋ .•⋆.𖤍.⋆•.  ๋𖥔.°❀⋆.ೃ࿔*:･![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/6b8ce13c9bd479b5785951394cb628d3d2f8b78c/Snoopy%20gif)⋆.ೃ࿔*:･୭⊹‿︵⊱⋆⊰︵‿⊹୧ 
+</p>
 <br clear="left"/> </p>
 
 
