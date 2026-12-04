@@ -63,11 +63,29 @@ i dont block people,if theres an issue you have with me for whatever}}$ $\color{
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/07e7ec210b097457faa0068e6ce9cc4296e7bf9b/fire2.gif)
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/0fccc5cfe36d8046d2453e15d627b623ff3eebc4/47965-tint-ed4a9b-44-difference.png)
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/093a0e5d08e488377fe70e987a86c7022e7037f8/c20f17fc.gif) $\color{#FF007F}{\text{PUH-LEAAAAASEEE}}$ $\color{#FC80A5}{\text{respect this}}$ $\color{#FF007F}{\text{ DNI,if you don't}}$ $\color{#FC80A5}{\text{I'm gonna have}}$ $\color{#FF007F}{\text{a really bad}}$ $\color{#FC80A5}{\text{time and so}}$ $\color{#FF007F}{\text{will you.}}$
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/093a0e5d08e488377fe70e987a86c7022e7037f8/c20f17fc.gif) $\color{#FF007F}{\text{PUH-LEAAAAASEEE}}$ $\color{#FC80A5}{\text{respect this}}$ $\color{#FF007F}{\text{ DNI,if you don't}}$ $\color{#FC80A5}{\text{I'm gonna have}}$ $\color{#FF007F}{\text{a really bad}}$ $\color{#FC80A5}{\text{time and so}}$ $\color{#FF007F}{\text{will you.}}$ 
 
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/07e7ec210b097457faa0068e6ce9cc4296e7bf9b/fire2.gif)
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/07e7ec210b097457faa0068e6ce9cc4296e7bf9b/fire2.gif) </p>
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/e16b44faec3db478767155618d428e76ec901409/Untitled29_20261203032827.png)
+
+<p align="left">
+
+$\color{#FF007F}{\text{ ɬąƙɛ ყơųཞ ɬıɱɛ,}}$
+
+୭⊹‿︵⊱⋆⊰︵‿⊹୧ . ..𓂃 ࣪☘︎ִֶָ ִֶָ་༘࿐❤︎.𖥔 ܁ ˖𓂃.☘︎ ܁˖
+
+
+<p align="right ">
+  
+$\color{#FF007F}{\text{ι ωαηηα кησω уσυ'яє мιѕѕιηg мє,}}$
+
+
+ʚ｡ ₊°༺❤︎༻°₊ ｡ɞ༄✶*ੈ♬°.ೃ⁺‧₊˚ ཐི⋆♱⋆ཋྀ ˚₊‧⁺𖤍⊹ ࣪ ˖
+
+<p align="center">
+
+$\color{#FF007F}{\text{{𝕴 𝖒𝖎𝖘𝖘 𝖞𝖔𝖚 𝖘𝖔 𝖕𝖊𝖗𝖘𝖎𝖘𝖙𝖊𝖓𝖙𝖑𝖞.}}$
 
 <div align="center">
 
