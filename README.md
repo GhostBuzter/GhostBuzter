@@ -117,4 +117,4 @@ i dont block people,if theres an issue you have with me for whatever}}$ $\color{
   
   [![GhostBuzter](gif-color-changer-uwarp.design.gif)](https://guns.lol/ghostbuzter)
 
-
+no music yet cries
