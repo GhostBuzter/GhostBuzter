@@ -140,4 +140,5 @@ no music yet cries
 </p>
 <br clear="left"/> </p>
 
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/3a6025d4e680bd2e68d4220fc5925077318bea9a/g124.gif)![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/3a6025d4e680bd2e68d4220fc5925077318bea9a/f550f2f6.gif)![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/3a6025d4e680bd2e68d4220fc5925077318bea9a/8b9bcadd.gif)![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/3a6025d4e680bd2e68d4220fc5925077318bea9a/2b8f571c.gif)
 
