@@ -112,9 +112,9 @@ i dont block people,if theres an issue you have with me for whatever}}$ $\color{
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/fd2d75dc1a5c138b7bb59b01c25916b2a0f555be/5501d663.gif)
 
 
+
 <p align="center">
   
-  <a href="https://guns.lol/ghostbuzter"> <img src="path/to/https://github.com/GhostBuzter/GhostBuzter/blob/d89d48996161dfe239bce25bd943562cef2eb627/gif-color-changer-uwarp.design.gif" alt="guns lol link" width="300">
-  </a>
-</p>
+  [![GhostBuzter](gif-color-changer-uwarp.design.gif)](https://guns.lol/ghostbuzter)
+
 
