@@ -131,8 +131,7 @@ no music yet cries
 </p>
 
 
-![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/c8f38154ad50ff296c029b0085c2fc1fa7d88b16/48496-tint-ed4a9b-31-difference.png)
-༄✶*ੈ♬°.ೃ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/dc77034382cc80bdfca7cab73f274921420840d2/Severed%20arm%20thing)⁺‧₊˚ ཐི⋆♱⋆ཋྀ ˚₊‧⁺𖤍⊹ ࣪ ˖
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/c8f38154ad50ff296c029b0085c2fc1fa7d88b16/48496-tint-ed4a9b-31-difference.png) 𓏲.ೃ࿔❀˙˖ ｡୭⊹‿︵⊱⋆⊰︵‿⊹୧ ༄✶*ੈ♬°.ೃ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/dc77034382cc80bdfca7cab73f274921420840d2/Severed%20arm%20thing)⁺‧₊˚ ཐི⋆♱⋆ཋྀ ˚₊‧⁺𖤍⊹ ࣪ ˖₊ ⊹۶ৎ⋆.ೃ࿔*:･₊
 </p><br clear="left"/>  </p>
 
 <p align="right">
