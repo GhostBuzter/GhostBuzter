@@ -160,3 +160,9 @@ no music yet cries
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/3a6025d4e680bd2e68d4220fc5925077318bea9a/g124.gif)![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/3a6025d4e680bd2e68d4220fc5925077318bea9a/f550f2f6.gif)![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/3a6025d4e680bd2e68d4220fc5925077318bea9a/8b9bcadd.gif)![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/3a6025d4e680bd2e68d4220fc5925077318bea9a/2b8f571c.gif)
 
+
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/313689626b555c4298f17fbf2004091e374037c0/e3bb96d8.png)
+
+⁺‧₊˚ ཐི⋆♱⋆ཋྀ ˚₊‧⁺⋆.ೃ࿔*:･.𖥔 ๋ .•⋆.𖤍.⋆•.  ๋𖥔.. ݁₊ ⊹ . ݁˖ . ݁₊ ⊹۶ৎ⋆.ೃ࿔*:･₊୭⊹‿︵⊱⋆⊰︵‿⊹୧ 𓏲.ೃ࿔❀˙˖ ｡
+
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/e4a20bc5f9fe2b1a15ab8868c67fe86bf0f859e4/My%20bizzare%20adventure)
