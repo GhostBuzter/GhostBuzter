@@ -98,6 +98,7 @@ i dont block people,if theres an issue you have with me for whatever}}$ $\color{
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/a2267e05087fdd2728a9fb2a88f7787683d9876f/Gunslinger)
 
 ![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/f195e426c4f77a81cbad79d76a9859715ed414b1/Bullet%20puncture%20gif)
+![image alt](https://github.com/GhostBuzter/GhostBuzter/blob/f1ca59f2075ddbb9dce8c747eeda8aa52c46f6ab/6130186d.gif)
 
 <p align="left"> 
   
