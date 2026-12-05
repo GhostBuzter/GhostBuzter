@@ -85,7 +85,7 @@ $\color{#FF007F}{\text{ι ωαηηα кησω уσυ'яє мιѕѕιηg мє,}}$
 
 <p align="center">
 
-$\color{#FF007F}{\text{{𝕴 𝖒𝖎𝖘𝖘 𝖞𝖔𝖚 𝖘𝖔 𝖕𝖊𝖗𝖘𝖎𝖘𝖙𝖊𝖓𝖙𝖑𝖞.}}$
+$\color{#FF007F}{\text{𝕴 𝖒𝖎𝖘𝖘 𝖞𝖔𝖚 𝖘𝖔 𝖕𝖊𝖗𝖘𝖎𝖘𝖙𝖊𝖓𝖙𝖑𝖞.}}$
 
 <div align="center">
 
